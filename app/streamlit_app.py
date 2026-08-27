@@ -63,7 +63,12 @@ with tab1:
             ["Contract", "InternetService", "PaymentMethod", "TechSupport",
              "OnlineSecurity", "SeniorCitizen", "Partner", "Dependents"]
         )
-        rate = df.groupby(feature, observed=False)["Churn"].mean().reset_index()
+        rate = (
+            df.groupby(feature, observed=False)["Churn"]
+            .mean()
+            .reset_index(name="Churn rate")
+        )
+
         rate["Churn rate"] *= 100
         fig = px.bar(rate, x=feature, y="Churn rate", title=f"Churn rate by {feature}")
         st.plotly_chart(fig, use_container_width=True)

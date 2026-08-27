@@ -1,0 +1,62 @@
+{
+  "best_model": "logistic_regression",
+  "features": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges",
+    "tenure_years",
+    "monthly_to_total_ratio",
+    "avg_monthly_spend",
+    "services_count",
+    "tenure_group"
+  ],
+  "metrics": {
+    "logistic_regression": {
+      "precision": 0.5058626465661642,
+      "recall": 0.8074866310160428,
+      "f1": 0.6220391349124614,
+      "roc_auc": 0.845118706244026,
+      "tn": 740,
+      "fp": 295,
+      "fn": 72,
+      "tp": 302
+    },
+    "random_forest": {
+      "precision": 0.5519348268839104,
+      "recall": 0.7245989304812834,
+      "f1": 0.6265895953757226,
+      "roc_auc": 0.8342814332584154,
+      "tn": 815,
+      "fp": 220,
+      "fn": 103,
+      "tp": 271
+    },
+    "xgboost": {
+      "precision": 0.5254237288135594,
+      "recall": 0.7459893048128342,
+      "f1": 0.6165745856353592,
+      "roc_auc": 0.8386266759668294,
+      "tn": 783,
+      "fp": 252,
+      "fn": 95,
+      "tp": 279
+    }
+  },
+  "random_state": 42
+}
